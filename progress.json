@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T18:00:18.316Z",
+  "generated_at": "2026-11-27T18:00:21.190Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -78,6 +78,97 @@
       "last_pushed_at": "2026-03-03T14:20:57.505Z",
       "language": "python",
       "lines": 25
+    },
+    "problem:6": {
+      "kind": "problem",
+      "id": "6",
+      "title": "Calculate Eigenvalues of a Matrix",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/6",
+      "path": "problems/0006-calculate-eigenvalues-of-a-matrix",
+      "first_solved_at": "2026-06-29T12:25:30.122Z",
+      "last_pushed_at": "2026-06-29T12:25:30.122Z",
+      "language": "python",
+      "lines": 6
+    },
+    "problem:7": {
+      "kind": "problem",
+      "id": "7",
+      "title": "Matrix Transformation ",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/7",
+      "path": "problems/0007-matrix-transformation",
+      "first_solved_at": "2026-06-29T13:16:18.190Z",
+      "last_pushed_at": "2026-06-29T13:16:18.190Z",
+      "language": "python",
+      "lines": 13
+    },
+    "problem:8": {
+      "kind": "problem",
+      "id": "8",
+      "title": "Calculate 2x2 Matrix Inverse",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/8",
+      "path": "problems/0008-calculate-2x2-matrix-inverse",
+      "first_solved_at": "2026-06-29T13:19:56.053Z",
+      "last_pushed_at": "2026-06-29T13:19:56.053Z",
+      "language": "python",
+      "lines": 20
+    },
+    "problem:9": {
+      "kind": "problem",
+      "id": "9",
+      "title": "Matrix times Matrix ",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/9",
+      "path": "problems/0009-matrix-times-matrix",
+      "first_solved_at": "2026-06-29T13:25:01.763Z",
+      "last_pushed_at": "2026-06-29T13:25:01.763Z",
+      "language": "python",
+      "lines": 17
+    },
+    "problem:116": {
+      "kind": "problem",
+      "id": "116",
+      "title": "Derivative of a Polynomial",
+      "difficulty": "easy",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/116",
+      "path": "problems/0116-derivative-of-a-polynomial",
+      "first_solved_at": "2026-06-29T13:28:23.179Z",
+      "last_pushed_at": "2026-06-29T13:28:23.179Z",
+      "language": "python",
+      "lines": 3
+    },
+    "problem:309": {
+      "kind": "problem",
+      "id": "309",
+      "title": "Product Rule for Derivatives",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/309",
+      "path": "problems/0309-product-rule-for-derivatives",
+      "first_solved_at": "2026-06-29T19:02:53.976Z",
+      "last_pushed_at": "2026-06-29T19:02:53.976Z",
+      "language": "python",
+      "lines": 34
+    },
+    "problem:312": {
+      "kind": "problem",
+      "id": "312",
+      "title": "Quotient Rule for Derivatives",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/312",
+      "path": "problems/0312-quotient-rule-for-derivatives",
+      "first_solved_at": "2026-06-29T19:13:54.634Z",
+      "last_pushed_at": "2026-06-29T19:13:54.634Z",
+      "language": "python",
+      "lines": 34
     }
   }
 }
