@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T18:00:21.190Z",
+  "generated_at": "2026-11-27T18:00:24.041Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -169,6 +169,45 @@
       "last_pushed_at": "2026-06-29T19:13:54.634Z",
       "language": "python",
       "lines": 34
+    },
+    "problem:308": {
+      "kind": "problem",
+      "id": "308",
+      "title": "Gradient Direction and Magnitude",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/308",
+      "path": "problems/0308-gradient-direction-and-magnitude",
+      "first_solved_at": "2026-07-03T05:07:24.829Z",
+      "last_pushed_at": "2026-07-03T05:07:24.829Z",
+      "language": "python",
+      "lines": 35
+    },
+    "problem:215": {
+      "kind": "problem",
+      "id": "215",
+      "title": "Partial Derivatives of Multivariable Functions",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/215",
+      "path": "problems/0215-partial-derivatives-of-multivariable-functions",
+      "first_solved_at": "2026-07-03T05:15:01.949Z",
+      "last_pushed_at": "2026-07-03T05:15:01.949Z",
+      "language": "python",
+      "lines": 51
+    },
+    "problem:214": {
+      "kind": "problem",
+      "id": "214",
+      "title": "Chain Rule for Composite Functions",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/214",
+      "path": "problems/0214-chain-rule-for-composite-functions",
+      "first_solved_at": "2026-07-03T05:17:17.709Z",
+      "last_pushed_at": "2026-07-03T05:17:17.709Z",
+      "language": "python",
+      "lines": 52
     }
   }
 }
