@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T19:28:05.170Z",
+  "generated_at": "2026-11-27T19:29:49.508Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -251,9 +251,9 @@
       "url": "https://www.deep-ml.com/problems/82",
       "path": "problems/0082-grayscale-image-contrast-calculator",
       "first_solved_at": "2026-11-27T19:28:05.636Z",
-      "last_pushed_at": "2026-11-27T19:28:05.636Z",
+      "last_pushed_at": "2026-11-27T19:29:49.992Z",
       "language": "python",
-      "lines": 15
+      "lines": 14
     }
   }
 }
