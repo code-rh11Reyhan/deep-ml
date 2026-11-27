@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T18:00:24.041Z",
+  "generated_at": "2026-11-27T18:00:26.827Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -208,6 +208,28 @@
       "last_pushed_at": "2026-07-03T05:17:17.709Z",
       "language": "python",
       "lines": 52
+    },
+    "math:1": {
+      "kind": "math",
+      "id": "1",
+      "title": "Derivatives and Gradients",
+      "difficulty": "easy",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/1",
+      "path": "math/0001-derivatives-and-gradients",
+      "first_solved_at": "2026-11-27T18:00:26.824Z",
+      "last_pushed_at": "2026-11-27T18:00:26.824Z"
+    },
+    "math:2": {
+      "kind": "math",
+      "id": "2",
+      "title": "Multivariate Calculus",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/2",
+      "path": "math/0002-multivariate-calculus",
+      "first_solved_at": "2026-11-27T18:00:26.824Z",
+      "last_pushed_at": "2026-11-27T18:00:26.824Z"
     }
   }
 }
