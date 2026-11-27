@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T19:14:51.353Z",
+  "generated_at": "2026-11-27T19:28:05.170Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -241,6 +241,19 @@
       "path": "math/0155-the-fourier-transform-and-the-convolution-theorem",
       "first_solved_at": "2026-11-27T19:14:51.349Z",
       "last_pushed_at": "2026-11-27T19:14:51.349Z"
+    },
+    "problem:82": {
+      "kind": "problem",
+      "id": "82",
+      "title": "Grayscale Image Contrast Calculator",
+      "difficulty": "easy",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/82",
+      "path": "problems/0082-grayscale-image-contrast-calculator",
+      "first_solved_at": "2026-11-27T19:28:05.636Z",
+      "last_pushed_at": "2026-11-27T19:28:05.636Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
