@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:33:04.242Z",
+  "generated_at": "2026-12-21T10:57:12.190Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -306,6 +306,19 @@
       "last_pushed_at": "2026-12-21T10:33:03.972Z",
       "language": "python",
       "lines": 12
+    },
+    "intuition:find-the-edges": {
+      "kind": "intuition",
+      "id": "find-the-edges",
+      "title": "Find the edges",
+      "difficulty": "easy",
+      "category": "Computer vision",
+      "url": "https://www.deep-ml.com/intuition/find-the-edges",
+      "path": "intuition/find-the-edges-find-the-edges",
+      "first_solved_at": "2026-12-21T10:57:11.914Z",
+      "last_pushed_at": "2026-12-21T10:57:11.914Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
