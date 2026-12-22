@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**26** solved · 18 problems · 0 labs · 3 math · 5 intuition
+**27** solved · 18 problems · 0 labs · 3 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -43,6 +43,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [As the crow flies](https://www.deep-ml.com/intuition/as-the-crow-flies) | easy | 2026-12-22 | [solution](intuition/as-the-crow-flies-as-the-crow-flies) |
 | [Both lights green](https://www.deep-ml.com/intuition/both-lights-green) | easy | 2026-12-21 | [solution](intuition/both-lights-green-both-lights-green) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-21 | [solution](intuition/fair-share-fair-share) |
 | [Find the edges](https://www.deep-ml.com/intuition/find-the-edges) | easy | 2026-12-21 | [solution](intuition/find-the-edges-find-the-edges) |

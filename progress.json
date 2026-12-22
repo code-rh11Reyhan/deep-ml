@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:45:36.200Z",
+  "generated_at": "2026-12-22T18:53:52.579Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -330,6 +330,19 @@
       "path": "intuition/same-birthday-same-birthday-in-the-room",
       "first_solved_at": "2026-12-22T18:45:35.429Z",
       "last_pushed_at": "2026-12-22T18:45:35.429Z",
+      "language": "python",
+      "lines": 10
+    },
+    "intuition:as-the-crow-flies": {
+      "kind": "intuition",
+      "id": "as-the-crow-flies",
+      "title": "As the crow flies",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/as-the-crow-flies",
+      "path": "intuition/as-the-crow-flies-as-the-crow-flies",
+      "first_solved_at": "2026-12-22T18:53:52.064Z",
+      "last_pushed_at": "2026-12-22T18:53:52.064Z",
       "language": "python",
       "lines": 10
     }
