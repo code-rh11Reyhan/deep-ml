@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**34** solved · 18 problems · 0 labs · 4 math · 12 intuition
+**35** solved · 18 problems · 0 labs · 4 math · 13 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -48,6 +48,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Both lights green](https://www.deep-ml.com/intuition/both-lights-green) | easy | 2026-12-21 | [solution](intuition/both-lights-green-both-lights-green) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-21 | [solution](intuition/fair-share-fair-share) |
 | [Find the edges](https://www.deep-ml.com/intuition/find-the-edges) | easy | 2026-12-21 | [solution](intuition/find-the-edges-find-the-edges) |
+| [Fix the colors](https://www.deep-ml.com/intuition/fix-the-colors) | easy | 2026-12-23 | [solution](intuition/fix-the-colors-fix-the-colors) |
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-12-23 | [solution](intuition/grade-calculator-grade-calculator) |
 | [How many tables stay empty?](https://www.deep-ml.com/intuition/how-many-tables-stay-empty) | easy | 2026-12-21 | [solution](intuition/how-many-tables-stay-empty-how-many-tables-stay-empty) |
 | [How much does it stretch?](https://www.deep-ml.com/intuition/how-much-stretch) | easy | 2026-12-22 | [solution](intuition/how-much-stretch-how-much-does-it-stretch) |
