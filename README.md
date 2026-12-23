@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**35** solved · 18 problems · 0 labs · 4 math · 13 intuition
+**36** solved · 18 problems · 0 labs · 4 math · 14 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -55,6 +55,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-23 | [solution](intuition/how-spread-out-how-spread-out) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-22 | [solution](intuition/match-score-match-score) |
 | [Same birthday in the room](https://www.deep-ml.com/intuition/same-birthday) | easy | 2026-12-22 | [solution](intuition/same-birthday-same-birthday-in-the-room) |
+| [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-23 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-23 | [solution](intuition/the-shadow-the-shadow) |
 | [Which fruit is it?](https://www.deep-ml.com/intuition/nearest-neighbour) | easy | 2026-12-23 | [solution](intuition/nearest-neighbour-which-fruit-is-it) |
 
