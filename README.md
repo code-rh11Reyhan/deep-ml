@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**39** solved · 18 problems · 0 labs · 5 math · 16 intuition
+**40** solved · 18 problems · 0 labs · 5 math · 17 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -58,6 +58,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-22 | [solution](intuition/match-score-match-score) |
 | [Same birthday in the room](https://www.deep-ml.com/intuition/same-birthday) | easy | 2026-12-22 | [solution](intuition/same-birthday-same-birthday-in-the-room) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-23 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
+| [The best single direction](https://www.deep-ml.com/intuition/best-direction) | easy | 2026-12-24 | [solution](intuition/best-direction-the-best-single-direction) |
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-23 | [solution](intuition/the-shadow-the-shadow) |
 | [Which fruit is it?](https://www.deep-ml.com/intuition/nearest-neighbour) | easy | 2026-12-23 | [solution](intuition/nearest-neighbour-which-fruit-is-it) |
 | [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-12-24 | [solution](intuition/who-did-better-who-did-better) |

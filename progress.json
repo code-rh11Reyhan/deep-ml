@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:56:41.747Z",
+  "generated_at": "2026-12-24T07:59:33.657Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -497,6 +497,19 @@
       "last_pushed_at": "2026-12-24T06:56:40.821Z",
       "language": "python",
       "lines": 16
+    },
+    "intuition:best-direction": {
+      "kind": "intuition",
+      "id": "best-direction",
+      "title": "The best single direction",
+      "difficulty": "easy",
+      "category": "Shapes in space",
+      "url": "https://www.deep-ml.com/intuition/best-direction",
+      "path": "intuition/best-direction-the-best-single-direction",
+      "first_solved_at": "2026-12-24T07:59:33.119Z",
+      "last_pushed_at": "2026-12-24T07:59:33.119Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
