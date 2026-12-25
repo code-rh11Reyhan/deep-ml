@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:12:47.889Z",
+  "generated_at": "2026-12-25T09:05:49.141Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -687,6 +687,19 @@
       "path": "math/0049-pca-via-covariance-eigendecomposition",
       "first_solved_at": "2026-12-24T20:12:48.854Z",
       "last_pushed_at": "2026-12-24T20:12:48.854Z"
+    },
+    "problem:191": {
+      "kind": "problem",
+      "id": "191",
+      "title": "PCA Color Augmentation",
+      "difficulty": "hard",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/191",
+      "path": "problems/0191-pca-color-augmentation",
+      "first_solved_at": "2026-12-25T09:05:48.335Z",
+      "last_pushed_at": "2026-12-25T09:05:48.335Z",
+      "language": "python",
+      "lines": 120
     }
   }
 }
