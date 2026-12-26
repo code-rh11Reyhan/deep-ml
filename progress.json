@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:25:25.401Z",
+  "generated_at": "2026-12-26T07:41:17.524Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -724,6 +724,19 @@
       "path": "math/0186-interview-probability-puzzles-unreliable-witnesses-complements-and-who-rolls-first",
       "first_solved_at": "2026-12-26T06:25:23.035Z",
       "last_pushed_at": "2026-12-26T06:25:23.035Z"
+    },
+    "problem:237": {
+      "kind": "problem",
+      "id": "237",
+      "title": "Convert RGB Image to Grayscale",
+      "difficulty": "easy",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/237",
+      "path": "problems/0237-convert-rgb-image-to-grayscale",
+      "first_solved_at": "2026-12-26T07:41:15.405Z",
+      "last_pushed_at": "2026-12-26T07:41:15.405Z",
+      "language": "python",
+      "lines": 35
     }
   }
 }
