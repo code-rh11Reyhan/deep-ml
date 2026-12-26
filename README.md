@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**60** solved · 24 problems · 0 labs · 15 math · 21 intuition
+**61** solved · 25 problems · 0 labs · 15 math · 21 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -12,6 +12,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Apply Zero Padding to an Image](https://www.deep-ml.com/problems/239) | easy | 2026-12-26 | [solution](problems/0239-apply-zero-padding-to-an-image) |
 | [Calculate 2x2 Matrix Inverse](https://www.deep-ml.com/problems/8) | easy | 2026-06-29 | [solution](problems/0008-calculate-2x2-matrix-inverse) |
 | [Calculate Image Brightness](https://www.deep-ml.com/problems/70) | easy | 2026-03-03 | [solution](problems/0070-calculate-image-brightness) |
 | [Calculate Mean by Row or Column](https://www.deep-ml.com/problems/4) | easy | 2026-02-21 | [solution](problems/0004-calculate-mean-by-row-or-column) |

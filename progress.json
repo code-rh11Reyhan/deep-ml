@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:53:50.902Z",
+  "generated_at": "2026-12-26T08:34:50.762Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -750,6 +750,19 @@
       "last_pushed_at": "2026-12-26T07:53:48.781Z",
       "language": "python",
       "lines": 23
+    },
+    "problem:239": {
+      "kind": "problem",
+      "id": "239",
+      "title": "Apply Zero Padding to an Image",
+      "difficulty": "easy",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/239",
+      "path": "problems/0239-apply-zero-padding-to-an-image",
+      "first_solved_at": "2026-12-26T08:34:48.502Z",
+      "last_pushed_at": "2026-12-26T08:34:48.502Z",
+      "language": "python",
+      "lines": 39
     }
   }
 }
