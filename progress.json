@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:41:17.524Z",
+  "generated_at": "2026-12-26T07:53:50.902Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -737,6 +737,19 @@
       "last_pushed_at": "2026-12-26T07:41:15.405Z",
       "language": "python",
       "lines": 35
+    },
+    "problem:238": {
+      "kind": "problem",
+      "id": "238",
+      "title": "Flip an Image Horizontally or Vertically",
+      "difficulty": "easy",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/238",
+      "path": "problems/0238-flip-an-image-horizontally-or-vertically",
+      "first_solved_at": "2026-12-26T07:53:48.781Z",
+      "last_pushed_at": "2026-12-26T07:53:48.781Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
