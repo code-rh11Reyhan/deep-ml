@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:55:42.051Z",
+  "generated_at": "2026-12-26T06:25:25.401Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -713,6 +713,17 @@
       "last_pushed_at": "2026-12-26T05:55:39.280Z",
       "language": "python",
       "lines": 24
+    },
+    "math:186": {
+      "kind": "math",
+      "id": "186",
+      "title": "Interview Probability Puzzles: Unreliable Witnesses, Complements and Who Rolls First",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for ML",
+      "url": "https://www.deep-ml.com/math-problems/186",
+      "path": "math/0186-interview-probability-puzzles-unreliable-witnesses-complements-and-who-rolls-first",
+      "first_solved_at": "2026-12-26T06:25:23.035Z",
+      "last_pushed_at": "2026-12-26T06:25:23.035Z"
     }
   }
 }
